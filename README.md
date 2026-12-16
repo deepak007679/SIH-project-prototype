@@ -2,7 +2,7 @@
 Adaptive path planning and collision avoidance system for autonomous vehicles navigating unstructured Indian roads, simulated in MATLAB/Simulink with RoadRunner scenario design.
 # Adaptive Path Planning and Collision Avoidance for Autonomous Vehicles on Unstructured Indian Roads
 
-> Smart India Hackathon (SIH) Project
+> Smart India Hackathon (SIH) Project | **Team Name:** Team SIH | **Team ID:** 22041
 
 ## 📌 Problem Statement
 
@@ -121,13 +121,16 @@ Full methodology, design decisions, and results are documented in [`docs/technic
 
 ## 👥 Team
 
-| Name | Role |
-|---|---|
-| — | Perception & Sensor Fusion |
-| — | Path Planning |
-| — | Vehicle Dynamics & Control |
-| — | Scenario Design (RoadRunner) |
-| — | Documentation & Testing |
+- **Team Name:** Team SIH
+- **Team ID:** 22041
+
+### Team Members
+- Deepak R
+- Roopa K
+- Samarth
+- Bharath L
+- Dhanush D
+- Chaitanya Bhat
 
 ## 📜 License
 
